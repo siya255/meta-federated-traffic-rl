@@ -6,9 +6,9 @@ import time
 import subprocess
 
 # Define file paths to network and route files
-network_file = "/home/jetson/Desktop/22BCE1527_22BCE1607/Traffic-Light-Management-system-using-RL/maps/network2.net.xml"
-route_file = "/home/jetson/Desktop/22BCE1527_22BCE1607/Traffic-Light-Management-system-using-RL/maps/routes2.rou.xml"
-tripinfo_file = "/home/jetson/Desktop/22BCE1527_22BCE1607/Traffic-Light-Management-system-using-RL/maps/trips.trips.xml"
+network_file = "maps/network2.net.xml"
+route_file = "maps/routes2.rou.xml"
+tripinfo_file = "maps/trips.trips.xml"
 
 # Initialize the TraCI connection
 
