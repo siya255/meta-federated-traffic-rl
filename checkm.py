@@ -6,7 +6,7 @@ import gymnasium as gym
 from sumo_env import SumoEnvironment
 import matplotlib.pyplot as plt
 
-BASE_DIR = "/home/jetson/Desktop/22BCE1527_22BCE1607/Traffic-Light-Management-system-using-RL"
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 MAPS_DIR = os.path.join(BASE_DIR, "maps")
 SUMO_NET_PATH = os.path.join(MAPS_DIR, "network2.net.xml")
 SUMO_ROUTE_PATH = os.path.join(MAPS_DIR, "routes2.rou.xml")
